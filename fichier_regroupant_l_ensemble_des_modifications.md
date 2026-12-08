@@ -181,7 +181,7 @@ Certaines modifications peuvent avoir lieu avant celles décrites ci-dessus car 
 
 
 
-##### 01/12/2006:
+##### 03/12/2006:
 
 
 
@@ -215,7 +215,7 @@ Certaines modifications peuvent avoir lieu avant celles décrites ci-dessus car 
 
 |
 
-| - entreprise et vie économique : 
+| - entreprise et vie économique :
 
 |	- aucun ajout
 
@@ -251,7 +251,7 @@ Certaines modifications peuvent avoir lieu avant celles décrites ci-dessus car 
 
 ###### information :
 
-Sur certaines de mes notes, il se peut qu'il y est des petits dessins ou mots de personnes dans la classe qui prenne ma tablette. j'ai pris l'habitude de les laissé en souvenir. Ces messages et dessins ne te sont en aucun cas destiné. Je les ai laissé dans mes notes mais si il te pose vraiment problème je peux les retirer de mes notes. 
+Sur certaines de mes notes, il se peut qu'il y est des petits dessins ou mots de personnes dans la classe qui prenne ma tablette. j'ai pris l'habitude de les laissé en souvenir. Ces messages et dessins ne te sont en aucun cas destiné. Je les ai laissé dans mes notes mais si il te pose vraiment problème je peux les retirer de mes notes.
 
 
 
@@ -283,4 +283,129 @@ Certaines modifications peuvent avoir lieu avant celles décrites ci-dessus car 
 
 
 
+
+
+
+
+
+
+
+##### 08/12/2006:
+
+
+
+| - algorithme et complexité :
+
+|	- mise a jour du CM (il manque toujours le premier CM)
+
+|	- ajout du TD3 bis (TD réaliser à moitié ce jour)
+
+|\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+|
+
+| - algorithme complexité et programmation orienté objet :
+
+|	- ajout du TD4 (complet)
+
+|\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+|
+
+| - base de donnée 1 :
+
+|	- aucun ajout
+
+|\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+|
+
+| - entreprise et vie économique :
+
+|	- aucun ajout
+
+|\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+|
+
+| - structure des calculateurs :
+
+|	- aucun ajout
+
+|\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+|
+
+| - théorie des langages :
+
+|	- aucun ajout
+
+|
+
+
+
+
+
+###### Information :
+
+Aucune information en plus à transmettre.
+
+
+
+###### Modification qui vont venir :
+
+
+
+Lorsque j'aurais le temps de prendre note sur tablette j'ajouterais :
+
+
+
+1. CM1 d'algorithme et complexité 1
+2. Les TDs de structures des calculateurs
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+fin des modifications pour le moment
 

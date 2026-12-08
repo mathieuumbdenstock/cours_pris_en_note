@@ -1,12 +1,20 @@
+algorithme et complexité :
 
 
 
+&#x09;- CM (il manque le CM1) (CMs sur un seul fichier pdf) 			(mis à jour le 08/12/2026)
 
-###### algorithme et complexité :
+&#x09;- TD3 bis (le début 'complet de ce que l'on a vue en cours) 		(mis à jour le 08/12/2026)
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 
 
-&#x09;- CM (il manque le CM1) (l'ensemble des CMs sont sur un seul fichier pdf)
+algorithme complexité et programmation orienté objet :
+
+
+
+&#x09;- l'ensemble des CM (en ppt, pas de prise de note) 			(mis à jour le 01/12/2026)
 
 &#x09;- pas de TD pour le moment
 
@@ -14,33 +22,21 @@
 
 
 
-###### algorithme complexité et programmation orienté objet :
+base de donnée 1 :
 
 
 
-&#x09;- l'ensemble des CM (en ppt, pas de prise de note)
+&#x09;- CM (complet) (CMs sur un seul fichier pdf) 				(mis à jour le 01/12/2026)
 
-&#x09;- pas de TD pour le moment
+&#x09;- TD1 (complet) 							(mis à jour le 01/12/2026) (fini)
 
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-
-
-###### base de donnée 1 :
-
-
-
-&#x09;- CM (complet) (l'ensemble des CMs sont sur un seul fichier pdf)
-
-&#x09;- TD1 complet 
-
-&#x09;- TD2 (complet)
+&#x09;- TD2 (complet) 							(mis à jour le 01/12/2026) (fini)
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 
 
-###### entreprise et vie économique :
+entreprise et vie économique :
 
 
 
@@ -54,11 +50,11 @@
 
 
 
-###### structure des calculateurs :
+structure des calculateurs :
 
 
 
-&#x09;- CM (complet) (l'ensemble des CMs sont sur un seul fichier pdf)
+&#x09;- CM (complet) (CMs sur un seul fichier pdf)			 	(mis à jour le 01/12/2026) (fini)
 
 &#x09;- pas de TD pour le moment
 
@@ -66,17 +62,13 @@
 
 
 
-###### théorie des langages :
+théorie des langages :
 
-&#x09;- CM (complet) (l'ensemble des CMs sont sur un seul fichier pdf)
+&#x09;- CM (complet) (l'ensemble des CMs sont sur un seul fichier pdf) 	(mis à jour le 03/12/2026) (fini)
 
-&#x09;- TD1 (sans la démo) 
+&#x09;- TD1 (sans la démo / complet) (mis à jour le 03/12/2026)		(mis à jour le 03/12/2026) (fini)
 
-&#x09;- TD2 (complet)
+&#x09;- TD2 (complet) 							(mis à jour le 03/12/2026) (fini)
 
-&#x09;- modalité évaluation du TT
-
-
-
-
+&#x09;- modalité évaluation du TT 						(mis à jour le 03/12/2026) (fini)
 
